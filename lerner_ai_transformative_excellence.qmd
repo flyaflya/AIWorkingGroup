@@ -21,13 +21,13 @@ execute:
 
 ## Positioning Statement
 
-Lerner College should not aim to merely use AI. Every serious institution will say that. Lerner should aim to become the business school that turns AI into durable competitive advantage faster, more intelligently, and more responsibly than its peers.
+Lerner College should not aim merely to use AI, because every serious institution will say that. It should aim to become the business school that turns AI into durable competitive advantage faster, more intelligently, and more responsibly than its peers.
 
 AI is not just another tool. It is a force multiplier for judgment, creativity, analysis, communication, experimentation, and execution. It is changing the competence boundary for students, faculty, and staff in real time. Work that used to signal excellence is becoming table stakes. Work that used to be impossible is becoming feasible. The institutions that win will be the ones that redesign themselves around that reality first.
 
-Used well, AI becomes both a strategic thought partner and a tireless agent. It should augment real intelligence, not replace human responsibility.
+Used well, AI becomes both a strategic thought partner and a tireless agent. It should augment human intelligence, not replace human responsibility.
 
-Our task as educators is to push the envelope of competence for our students and ourselves. That edge is now moving because of AI. So Lerner must become more ambitious, more curious, and more discerning in how we teach, research, and operate.
+Our task as educators is to push the envelope of competence for our students and ourselves. Because AI is moving that edge in real time, Lerner must become more ambitious, curious, and discerning in how we teach, research, and operate.
 
 This is the doctrine:
 
@@ -45,9 +45,9 @@ Lerner wins if it becomes the place where AI is infused into the bloodstream and
 2. `Pioneering Scholarship`: Faculty use AI to move faster, see more, test more, and communicate more powerfully without outsourcing judgment.
 3. `Operational Excellence`: Staff and faculty redesign work so that routine white-collar labor is increasingly automated and human energy is redirected toward judgment, relationships, strategy, and creativity.
 
-This is how Lerner advances both the `AI Transformation & Technology` frontier and the `Innovation & Societal Change` frontier at the same time. AI becomes the capability engine. Innovation becomes the institutional habit.
+This is how Lerner advances both the `AI Transformation & Technology` frontier and the `Innovation & Societal Change` frontier. AI becomes the capability engine. Innovation becomes the institutional habit.
 
-As a leading business school, Lerner has a special obligation to harness the power of AI, understand its limitations, and direct it toward outcomes that are useful, responsible, and a force for good.
+As a leading business school, Lerner has a special obligation to harness AI, understand its limitations, and direct it toward useful, responsible outcomes.
 
 ## Why This Matters Now
 
@@ -55,7 +55,7 @@ The pre-AI model of competence is obsolete.
 
 Students can now produce decent first drafts, basic analyses, and routine summaries with a prompt. Faculty and staff can compress hours of work into minutes. That does not make human expertise irrelevant. It raises the bar for what human expertise must now do.
 
-The new standard is not to outperform AI at routine tasks. The new standard is to:
+The new standard is not to outperform AI at routine tasks. It is to:
 
 - ask better questions,
 - design better workflows,
@@ -67,7 +67,7 @@ If Lerner does this well, our graduates will be more capable, our scholarship wi
 
 ## The Lerner AI Framework
 
-At Lerner, AI capability should be built through a simple institutional model:
+Lerner should build AI capability through a simple institutional model:
 
 ```{mermaid}
 %%| fig-width: 5.25
@@ -99,12 +99,7 @@ flowchart TD
     mastery --> service["Service Impact"]
 ```
 
-The model has two parts:
-
-- The `four stages of competence` explain how people develop.
-- The three traits of `Ambition`, `Curiosity`, and `Discernment` explain how they must behave while developing.
-
-Together, they create an institutional framework for students, faculty, and staff.
+The model combines the `four stages of competence`, which explain how people develop, with the three traits of `Ambition`, `Curiosity`, and `Discernment`, which shape how they develop.
 
 ## The Four Stages of Competence
 
@@ -121,22 +116,18 @@ The key implication is simple: Lerner cannot stop at literacy. Literacy is the f
 
 ### Ambition
 
-Ambition means refusing to use AI for cosmetic improvement alone. The standard is not "a little faster." The standard is a radically better result.
-
-At Lerner, ambition means:
+Ambition means refusing to use AI for cosmetic improvement alone. The standard is not "a little faster." It is a radically better result.
 
 - targeting a step-change in both quality and quantity of output,
 - redesigning assignments and workflows instead of layering AI onto outdated ones,
 - expecting work product that is more rigorous, more insightful, and more polished than the pre-AI baseline,
 - and choosing goals that would have sounded unrealistic a year ago.
 
-The core question is: **Are we using AI to do old work slightly faster, or to do better work at a much higher level?**
+Core question: **Are we using AI to do old work slightly faster, or to do better work at a much higher level?**
 
 ### Curiosity
 
 Curiosity means exploring the jagged edge of AI capability before others make sense of it for us.
-
-At Lerner, curiosity means:
 
 - making experimentation normal,
 - testing new models and workflows in low-stakes environments,
@@ -144,13 +135,11 @@ At Lerner, curiosity means:
 - documenting surprises, failures, and breakthroughs,
 - and building a culture of tinkering that is leading-edge, not bleeding-edge.
 
-The core question is: **Do we know what is newly possible, or are we still behaving as though the old constraints are still true?**
+Core question: **Do we know what is newly possible, or are we still behaving as though the old constraints are still true?**
 
 ### Discernment
 
 Discernment means using judgment, not vibes, to decide when AI should be trusted, challenged, constrained, or overruled.
-
-At Lerner, discernment means:
 
 - checking claims, citations, numbers, and logic,
 - using human oversight where stakes are high,
@@ -158,7 +147,7 @@ At Lerner, discernment means:
 - knowing the difference between polished output and correct output,
 - and treating skepticism as a strength, not resistance.
 
-The core question is: **Where should AI run, where should humans intervene, and where does the institution need stronger safeguards?**
+Core question: **Where should AI run, where should humans intervene, and where does the institution need stronger safeguards?**
 
 ## Bold Institutional Commitments
 
@@ -168,8 +157,6 @@ If AI is central to future-ready education, scholarship, and operations, then ac
 
 Lerner should commit to providing faculty, staff, and students with access to frontier AI capability at a level equivalent to roughly `$100 per month` in model access and tokens per person. That is not a software perk. It is strategic infrastructure.
 
-The rationale is straightforward:
-
 - students need to graduate with real frontier fluency, not secondhand familiarity,
 - faculty need enough access to redesign courses and accelerate scholarship,
 - staff need enough access to automate routine work and improve service quality,
@@ -177,9 +164,7 @@ The rationale is straightforward:
 
 ### 2. Lerner Becomes a Practice Lab
 
-The college should treat itself as a living laboratory for AI-enabled education, research, and white-collar reinvention.
-
-That means:
+The college should treat itself as a living laboratory for AI-enabled education, research, and white-collar reinvention, with:
 
 - rapid pilots,
 - visible exemplars,
@@ -196,19 +181,19 @@ This does not require everyone to use AI the same way. It requires everyone to s
 
 ## The Innovation Multiplier
 
-Lerner should not use AI only to optimize what already exists. It should use AI to ignite innovation and empower creators, innovators, and entrepreneurs who are building better products, better organizations, and better solutions to real problems.
+Lerner should not use AI only to optimize what already exists. It should use AI to ignite innovation and empower people building better products, organizations, and solutions to real problems.
 
 This is where the innovation agenda and the AI agenda become one strategy:
 
 - AI accelerates ideation, prototyping, testing, and communication.
 - Innovation gives that capability a direction worth pursuing.
-- Together, they allow Lerner to create new educational experiences, new research possibilities, and new forms of societal impact faster than traditional institutional models allow.
+- Together, they allow Lerner to create new educational experiences, research possibilities, and forms of societal impact faster than traditional institutional models allow.
 
 The result is a college that does not merely react to transformation. It learns in public, builds in public, and shapes the frontier.
 
 ## How Lerner Wins
 
-Lerner should define victory in plain language:
+Victory should mean:
 
 - We produce graduates who know how to work with AI better than their peers.
 - We produce faculty scholarship faster and at higher quality without compromising rigor.
@@ -383,8 +368,8 @@ Lerner should track a compact set of indicators that tie directly to the strateg
 
 ## The Standard Going Forward
 
-Lerner should be explicit about the standard it is setting:
+Lerner should be explicit about the standard:
 
 > We will be ambitious enough to expect radically better outcomes, curious enough to discover what the frontier makes possible, and discerning enough to use AI with judgment. We will not be passive adopters. We will build institutional capability that transforms teaching, research, and service.
 
-That is what it means to achieve transformative excellence through ridiculously ambitious usage of AI.
+That is transformative excellence through radically ambitious use of AI.
