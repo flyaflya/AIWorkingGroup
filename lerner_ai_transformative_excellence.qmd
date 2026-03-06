@@ -9,6 +9,12 @@ format:
     number-sections: false
     embed-resources: true
     smooth-scroll: true
+  pdf:
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    embed-resources: true
+    smooth-scroll: true
 execute:
   echo: false
 ---
@@ -63,7 +69,7 @@ If Lerner does this well, our graduates will be more capable, our scholarship wi
 
 At Lerner, AI capability should be built through a simple institutional model:
 
-```mermaid
+```{mermaid}
 flowchart TD
     exposure[ExposureToCapability] --> awareness[ConsciousIncompetence]
     awareness --> guidedPractice[ConsciousCompetence]
