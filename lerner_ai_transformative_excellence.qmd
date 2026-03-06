@@ -1,0 +1,367 @@
+---
+title: "Achieving Transformative Excellence Through Ridiculously Ambitious Usage of AI"
+subtitle: "A Positioning Statement and Execution Framework for Lerner College"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    theme: cosmo
+    number-sections: false
+    embed-resources: true
+    smooth-scroll: true
+execute:
+  echo: false
+---
+
+## Positioning Statement
+
+Lerner College should not aim to merely use AI. Every serious institution will say that. Lerner should aim to become the business school that turns AI into durable competitive advantage faster, more intelligently, and more responsibly than its peers.
+
+AI is not just another tool. It is a force multiplier for judgment, creativity, analysis, communication, experimentation, and execution. It is changing the competence boundary for students, faculty, and staff in real time. Work that used to signal excellence is becoming table stakes. Work that used to be impossible is becoming feasible. The institutions that win will be the ones that redesign themselves around that reality first.
+
+Used well, AI becomes both a strategic thought partner and a tireless agent. It should augment real intelligence, not replace human responsibility.
+
+Our task as educators is to push the envelope of competence for our students and ourselves. That edge is now moving because of AI. So Lerner must become more ambitious, more curious, and more discerning in how we teach, research, and operate.
+
+This is the doctrine:
+
+- We will pursue a step-change, not a marginal gain.
+- We will use AI to drive dramatically higher quality and dramatically higher output.
+- We will make frontier experimentation normal, not exceptional.
+- We will develop the judgment to know when AI should lead, when humans should lead, and when both must work together.
+- We will not study the future of business from the sidelines. We will build it inside Lerner.
+
+## The Winning Thesis
+
+Lerner wins if it becomes the place where AI is infused into the bloodstream and ethos of the college across three fronts:
+
+1. `Distinctive Lerner Education`: Students learn how to perform at a higher level because the curriculum is redesigned around the new human-plus-AI competence frontier.
+2. `Pioneering Scholarship`: Faculty use AI to move faster, see more, test more, and communicate more powerfully without outsourcing judgment.
+3. `Operational Excellence`: Staff and faculty redesign work so that routine white-collar labor is increasingly automated and human energy is redirected toward judgment, relationships, strategy, and creativity.
+
+This is how Lerner advances both the `AI Transformation & Technology` frontier and the `Innovation & Societal Change` frontier at the same time. AI becomes the capability engine. Innovation becomes the institutional habit.
+
+As a leading business school, Lerner has a special obligation to harness the power of AI, understand its limitations, and direct it toward outcomes that are useful, responsible, and a force for good.
+
+## Why This Matters Now
+
+The pre-AI model of competence is obsolete.
+
+Students can now produce decent first drafts, basic analyses, and routine summaries with a prompt. Faculty and staff can compress hours of work into minutes. That does not make human expertise irrelevant. It raises the bar for what human expertise must now do.
+
+The new standard is not to outperform AI at routine tasks. The new standard is to:
+
+- ask better questions,
+- design better workflows,
+- verify what matters,
+- exercise sound judgment,
+- and create work that is more original, more rigorous, more useful, and more beautiful because AI is in the loop.
+
+If Lerner does this well, our graduates will be more capable, our scholarship will be more influential, and our operations will be more effective. If we do this poorly, we will automate mediocrity.
+
+## The Lerner AI Framework
+
+At Lerner, AI capability should be built through a simple institutional model:
+
+```mermaid
+flowchart TD
+    exposure[ExposureToCapability] --> awareness[ConsciousIncompetence]
+    awareness --> guidedPractice[ConsciousCompetence]
+    guidedPractice --> mastery[AppliedMastery]
+    ambition[Ambition] --> guidedPractice
+    curiosity[Curiosity] --> awareness
+    discernment[Discernment] --> mastery
+    mastery --> teaching[TeachingImpact]
+    mastery --> research[ResearchImpact]
+    mastery --> service[ServiceImpact]
+```
+
+The model has two parts:
+
+- The `four stages of competence` explain how people develop.
+- The three traits of `Ambition`, `Curiosity`, and `Discernment` explain how they must behave while developing.
+
+Together, they create an institutional framework for students, faculty, and staff.
+
+## The Four Stages of Competence
+
+| Stage | What it means in an AI era | What Lerner must do | Failure mode if ignored |
+|---|---|---|---|
+| `Unconscious Incompetence` | People do not yet understand what frontier AI can and cannot do. | Expose the community to concrete, role-specific examples of excellent AI-enabled work. | Complacency, fear, or dismissal. |
+| `Conscious Incompetence` | People can now see the gap between current performance and possible performance. | Provide low-stakes practice, workshops, exemplars, and safe experimentation. | Anxiety without momentum. |
+| `Conscious Competence` | People can produce strong work with AI, but only with deliberate effort and supervision. | Teach workflows, prompting, verification, documentation, and reproducibility. | Fragile adoption and uneven quality. |
+| `Unconscious Competence` | High-quality human-plus-AI performance becomes habitual and scalable. | Redesign courses, research systems, and operations around new best practices. | Plateauing while the frontier keeps moving. |
+
+The key implication is simple: Lerner cannot stop at literacy. Literacy is the floor. We need repeated movement toward mastery.
+
+## The Three Non-Negotiable Traits
+
+### Ambition
+
+Ambition means refusing to use AI for cosmetic improvement alone. The standard is not "a little faster." The standard is a radically better result.
+
+At Lerner, ambition means:
+
+- targeting a step-change in both quality and quantity of output,
+- redesigning assignments and workflows instead of layering AI onto outdated ones,
+- expecting work product that is more rigorous, more insightful, and more polished than the pre-AI baseline,
+- and choosing goals that would have sounded unrealistic a year ago.
+
+The core question is: **Are we using AI to do old work slightly faster, or to do better work at a much higher level?**
+
+### Curiosity
+
+Curiosity means exploring the jagged edge of AI capability before others make sense of it for us.
+
+At Lerner, curiosity means:
+
+- making experimentation normal,
+- testing new models and workflows in low-stakes environments,
+- comparing outputs across tools and methods,
+- documenting surprises, failures, and breakthroughs,
+- and building a culture of tinkering that is leading-edge, not bleeding-edge.
+
+The core question is: **Do we know what is newly possible, or are we still behaving as though the old constraints are still true?**
+
+### Discernment
+
+Discernment means using judgment, not vibes, to decide when AI should be trusted, challenged, constrained, or overruled.
+
+At Lerner, discernment means:
+
+- checking claims, citations, numbers, and logic,
+- using human oversight where stakes are high,
+- keeping ethical, legal, and pedagogical responsibilities in view,
+- knowing the difference between polished output and correct output,
+- and treating skepticism as a strength, not resistance.
+
+The core question is: **Where should AI run, where should humans intervene, and where does the institution need stronger safeguards?**
+
+## Bold Institutional Commitments
+
+### 1. Frontier Access Is Infrastructure
+
+If AI is central to future-ready education, scholarship, and operations, then access cannot be rationed like a side tool.
+
+Lerner should commit to providing faculty, staff, and students with access to frontier AI capability at a level equivalent to roughly `$100 per month` in model access and tokens per person. That is not a software perk. It is strategic infrastructure.
+
+The rationale is straightforward:
+
+- students need to graduate with real frontier fluency, not secondhand familiarity,
+- faculty need enough access to redesign courses and accelerate scholarship,
+- staff need enough access to automate routine work and improve service quality,
+- and the college needs a visible signal that it intends to lead, not wait.
+
+### 2. Lerner Becomes a Practice Lab
+
+The college should treat itself as a living laboratory for AI-enabled education, research, and white-collar reinvention.
+
+That means:
+
+- rapid pilots,
+- visible exemplars,
+- communities of practice,
+- role-specific playbooks,
+- shared workflows and templates,
+- and a standing expectation that learnings are disseminated across the college.
+
+### 3. Every Unit Must Show Evidence
+
+Every department, center, and administrative function should be able to show how it is using AI to improve quality, speed, insight, or service.
+
+This does not require everyone to use AI the same way. It requires everyone to show serious movement.
+
+## The Innovation Multiplier
+
+Lerner should not use AI only to optimize what already exists. It should use AI to ignite innovation and empower creators, innovators, and entrepreneurs who are building better products, better organizations, and better solutions to real problems.
+
+This is where the innovation agenda and the AI agenda become one strategy:
+
+- AI accelerates ideation, prototyping, testing, and communication.
+- Innovation gives that capability a direction worth pursuing.
+- Together, they allow Lerner to create new educational experiences, new research possibilities, and new forms of societal impact faster than traditional institutional models allow.
+
+The result is a college that does not merely react to transformation. It learns in public, builds in public, and shapes the frontier.
+
+## How Lerner Wins
+
+Lerner should define victory in plain language:
+
+- We produce graduates who know how to work with AI better than their peers.
+- We produce faculty scholarship faster and at higher quality without compromising rigor.
+- We produce a staff operating model that eliminates routine friction and increases responsiveness.
+- We create assignments, analyses, experiences, and ventures that would have been impractical or impossible in a pre-AI environment.
+- We become known as a college that does not merely talk about AI, but operationalizes it.
+
+## AI Inventory Checklist
+
+This checklist is designed to track whether faculty and staff are actually building capability. A checked item should be backed by evidence such as a syllabus, assignment, workflow, artifact, prompt library, dashboard, report, or demonstration.
+
+Suggested interpretation:
+
+- `Basic Use`: AI is used for support on discrete tasks.
+- `Integrated Use`: AI is embedded in recurring workflows and teaching or operating design.
+- `Transformative Use`: AI enables outcomes that materially change what the person or unit can achieve.
+
+### Teaching Inventory Checklist
+
+#### Basic Use
+
+- [ ] Uses AI to draft lecture slides, in-class examples, or case prompts.
+- [ ] Uses AI to generate rubric language, assignment instructions, or grading criteria.
+- [ ] Uses AI to brainstorm discussion questions, quiz items, or exam study guides.
+- [ ] Uses AI to create alternative explanations for difficult concepts.
+- [ ] Uses AI to produce first-pass feedback on writing or presentations before instructor review.
+- [ ] Uses AI to create assignment variations or practice sets for different sections or modalities.
+- [ ] States permitted and prohibited AI use clearly in the syllabus or assignment sheet.
+- [ ] Demonstrates at least one live AI workflow to students and explains its limits.
+
+#### Integrated Use
+
+- [ ] Requires students to use AI for brainstorming, outlining, or revision and to document that use.
+- [ ] Requires students to critique AI output for accuracy, logic, bias, or evidence quality.
+- [ ] Uses AI to generate role-play scenarios, negotiation prompts, or discussion simulations.
+- [ ] Uses AI to personalize examples or applications by industry, geography, or student interest.
+- [ ] Uses AI to automate low-value grading or feedback tasks while retaining instructor oversight.
+- [ ] Redesigns assignments so students must compare their reasoning against AI-generated reasoning.
+- [ ] Uses AI to generate formative feedback loops before final submission.
+- [ ] Integrates AI into experiential learning, consulting, analytics, or entrepreneurship activities.
+
+#### Transformative Use
+
+- [ ] Has created an assignment that would have been impractical or impossible to complete without AI.
+- [ ] Uses AI-powered simulation, tutoring, or coaching to create individualized learning experiences at scale.
+- [ ] Has replaced a pre-AI assignment with a more advanced task focused on judgment, synthesis, or decision quality.
+- [ ] Requires students to produce reproducible analyses, code-backed reports, or polished web-published outputs with AI assistance.
+- [ ] Uses AI to generate dynamic cases, synthetic but realistic business data, or interactive scenario trees for live decision-making.
+- [ ] Has built a course workflow in which AI expands the amount of iteration, feedback, and practice students can receive.
+- [ ] Can show that students are learning how to manage human-plus-AI workflows, not just use prompts.
+- [ ] Can point to one signature teaching practice that differentiates Lerner from peer schools because AI is embedded in it.
+
+### Research Inventory Checklist
+
+#### Basic Use
+
+- [ ] Uses AI to summarize papers, extract key themes, or compare articles for a literature review.
+- [ ] Uses AI to refine research questions, hypotheses, or conceptual framing.
+- [ ] Uses AI for coding support in Python, R, Stata, SQL, or related tools.
+- [ ] Uses AI to clean, structure, label, or document data-processing workflows.
+- [ ] Uses AI to draft tables, appendices, or first-pass manuscript prose for later human revision.
+- [ ] Uses AI to improve writing clarity, organization, and concision.
+- [ ] Uses AI to prepare conference abstracts, presentation outlines, or dissemination materials.
+
+#### Integrated Use
+
+- [ ] Uses AI to accelerate literature synthesis while manually verifying claims and citations.
+- [ ] Uses AI to generate or refine reproducible analysis scripts.
+- [ ] Uses AI to create publication-quality charts or figures that materially exceed spreadsheet defaults.
+- [ ] Uses AI to support replication, robustness checks, or alternative model specifications.
+- [ ] Uses AI to compare reviewer comments against revision plans and response letters.
+- [ ] Uses AI to help translate technical findings into executive, practitioner, or policy-facing outputs.
+- [ ] Uses AI across multiple stages of the research workflow rather than in only one isolated task.
+- [ ] Maintains a documented verification standard for citation accuracy, analytical integrity, and disclosure.
+
+#### Transformative Use
+
+- [ ] Has used AI to expand the scope, speed, or interdisciplinarity of a research project in a material way.
+- [ ] Has built an agentic or semi-agentic workflow for synthesis, coding, visualization, or dissemination with human review gates.
+- [ ] Uses AI to generate polished, beautiful, code-based figures or dashboards that are dramatically more informative than default spreadsheet output.
+- [ ] Uses AI to synthesize multimodal evidence such as text, tables, transcripts, images, or reports.
+- [ ] Uses AI to create reusable research infrastructure such as prompt libraries, code templates, or shared lab workflows.
+- [ ] Has produced at least one research output whose quality, speed, or communicative power would have been very difficult to achieve in a pre-AI workflow.
+- [ ] Disseminates learned workflows to colleagues, coauthors, centers, or graduate students.
+
+### Service Inventory Checklist
+
+#### Basic Use
+
+- [ ] Uses AI to draft emails, memos, agendas, meeting summaries, or reports.
+- [ ] Uses AI to rewrite communications for tone, clarity, or audience.
+- [ ] Uses AI to create FAQs, process documents, or onboarding guides.
+- [ ] Uses AI to summarize policy documents, accreditation guidance, or administrative updates.
+- [ ] Uses AI to turn rough notes into polished documents, templates, or slide decks.
+- [ ] Uses AI to support calendar planning, event preparation, or routine office productivity tasks.
+- [ ] Uses AI to create first-pass content for websites, newsletters, or stakeholder communications.
+
+#### Integrated Use
+
+- [ ] Uses AI to redesign a recurring workflow, not just speed up one-off tasks.
+- [ ] Uses AI to generate standard operating procedures, decision trees, or service scripts.
+- [ ] Uses AI to prepare dashboards, briefs, or executive summaries from recurring data inputs.
+- [ ] Uses AI to support student-facing or faculty-facing service interactions with human review.
+- [ ] Uses AI to build searchable internal knowledge resources for common questions and requests.
+- [ ] Uses AI to improve event operations, stakeholder outreach, or program administration.
+- [ ] Can show measurable time savings, quality gains, or response improvements from AI use.
+- [ ] Can explain where human approval is required and why.
+
+#### Transformative Use
+
+- [ ] Has partially automated a white-collar workflow that previously required repeated manual effort.
+- [ ] Uses AI to triage, draft, route, or summarize recurring service requests so humans focus on exceptions and judgment.
+- [ ] Has built or adopted a workflow where AI handles first-pass analysis, drafting, or classification before human escalation.
+- [ ] Uses AI to improve both scale and personalization in student, faculty, alumni, or partner communications.
+- [ ] Can show that a unit now delivers higher service quality or throughput without adding equivalent labor.
+- [ ] Has created a repeatable service innovation that other units at Lerner could adopt.
+- [ ] Maintains clear guardrails for privacy, compliance, and human accountability in automated workflows.
+
+## Capability Expectations By Role
+
+Not everyone needs the same pattern of mastery, but everyone needs real movement.
+
+| Group | Minimum expectation | Higher bar |
+|---|---|---|
+| `Students` | Understand acceptable use, critique AI output, and use AI productively in course work. | Complete higher-order assignments that require judgment, verification, and sophisticated human-plus-AI workflows. |
+| `Faculty` | Use AI for preparation, feedback, research support, and course clarity. | Redesign courses and scholarship workflows around frontier capability and publish or share exemplars. |
+| `Staff` | Use AI for communication, summarization, document creation, and recurring productivity tasks. | Redesign and partially automate recurring service workflows with clear human oversight. |
+| `Leaders` | Signal the importance of AI capability, access, and training. | Allocate resources, reward exemplars, remove friction, and hold units accountable for progress. |
+
+## Execution Roadmap
+
+### First 90 Days
+
+- Approve the positioning statement and align it with Lerner's strategic-plan language.
+- Establish a college-wide AI access commitment and clarify approved tools and guardrails.
+- Launch a baseline inventory using the checklist in teaching, research, and service.
+- Identify visible exemplars from early adopters and turn them into short case studies.
+- Run role-specific workshops for faculty, staff, and academic leaders focused on real workflows.
+
+### Academic Year 1
+
+- Require each academic unit and major administrative function to complete an AI capability review.
+- Redesign a meaningful share of courses to include explicit AI-use expectations and higher-order assignments.
+- Create communities of practice around teaching, research acceleration, and service automation.
+- Build a repository of approved prompts, exemplars, workflows, and policy templates.
+- Partner with Lerner innovation and entrepreneurship assets to create visible pilot projects, showcases, and venture-oriented use cases.
+- Fund pilots that target major improvements in student learning, scholarly productivity, and service responsiveness.
+
+### Years 2-3
+
+- Move from pilots to standard operating practice in high-value use cases.
+- Build signature Lerner experiences that are clearly impossible without AI-enabled workflows.
+- Publicize research, executive education, and industry partnerships built around Lerner's AI capability.
+- Tie professional development, recognition, and resource allocation to demonstrated progress.
+- Refresh the inventory annually so the standard rises as the frontier rises.
+
+## Scorecard And Accountability
+
+Lerner should track a compact set of indicators that tie directly to the strategic plan.
+
+| Area | Indicator | What success looks like |
+|---|---|---|
+| `Education` | Course integration rate | A growing share of courses explicitly teach or assess AI-enabled reasoning and workflow capability. |
+| `Education` | Assignment redesign count | More assignments are focused on judgment, synthesis, decision quality, and verification rather than routine output generation. |
+| `Education` | Student capability evidence | Students can show artifacts demonstrating ambitious, curious, and discerning use of AI. |
+| `Scholarship` | AI-enabled workflow adoption | More faculty are using AI in literature synthesis, coding, analysis, visualization, and dissemination. |
+| `Scholarship` | Research acceleration evidence | Faculty can document time saved, scope expanded, or quality improved through AI-enabled workflows. |
+| `Operations` | Service process redesign | More units can show recurring workflows that are faster, better documented, and partially automated. |
+| `Operations` | Response and throughput gains | Student, faculty, and partner service improves in responsiveness, consistency, and scale. |
+| `Institutional Risk Management` | Discernment indicators | Verification practices, human-in-the-loop checkpoints, privacy safeguards, and responsible-use training are visible and documented. |
+| `Strategic Impact` | Reputation and external pull | Lerner attracts more partnerships, executive education demand, and recognition as a leader in AI-enabled business education. |
+
+## The Standard Going Forward
+
+Lerner should be explicit about the standard it is setting:
+
+> We will be ambitious enough to expect radically better outcomes, curious enough to discover what the frontier makes possible, and discerning enough to use AI with judgment. We will not be passive adopters. We will build institutional capability that transforms teaching, research, and service.
+
+That is what it means to achieve transformative excellence through ridiculously ambitious usage of AI.
