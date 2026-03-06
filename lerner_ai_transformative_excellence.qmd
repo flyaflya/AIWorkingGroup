@@ -70,16 +70,33 @@ If Lerner does this well, our graduates will be more capable, our scholarship wi
 At Lerner, AI capability should be built through a simple institutional model:
 
 ```{mermaid}
+%%| fig-width: 5.25
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "primaryColor": "#EAF3FF",
+    "primaryTextColor": "#16324F",
+    "primaryBorderColor": "#4F7CAC",
+    "secondaryColor": "#F4F8FC",
+    "tertiaryColor": "#EEF4F9",
+    "lineColor": "#6B7A90",
+    "fontFamily": "Aptos, Calibri, Arial, sans-serif",
+    "borderRadius": 10
+  },
+  "flowchart": {
+    "curve": "rounded"
+  }
+}}%%
 flowchart TD
-    exposure[ExposureToCapability] --> awareness[ConsciousIncompetence]
-    awareness --> guidedPractice[ConsciousCompetence]
-    guidedPractice --> mastery[AppliedMastery]
-    ambition[Ambition] --> guidedPractice
-    curiosity[Curiosity] --> awareness
-    discernment[Discernment] --> mastery
-    mastery --> teaching[TeachingImpact]
-    mastery --> research[ResearchImpact]
-    mastery --> service[ServiceImpact]
+    exposure["Exposure To Capability"] --> awareness["Conscious Incompetence"]
+    awareness --> guidedPractice["Conscious Competence"]
+    guidedPractice --> mastery["Applied Mastery"]
+    ambition["Ambition"] --> guidedPractice
+    curiosity["Curiosity"] --> awareness
+    discernment["Discernment"] --> mastery
+    mastery --> teaching["Teaching Impact"]
+    mastery --> research["Research Impact"]
+    mastery --> service["Service Impact"]
 ```
 
 The model has two parts:
