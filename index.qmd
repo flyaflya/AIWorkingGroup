@@ -10,11 +10,15 @@ format:
     embed-resources: true
     smooth-scroll: true
   pdf:
+    pdf-engine: xelatex
+    documentclass: scrartcl
+    fontsize: 11pt
     toc: true
     toc-depth: 3
     number-sections: false
-    embed-resources: true
-    smooth-scroll: true
+    geometry:
+      - margin=0.7in
+    colorlinks: true
 execute:
   echo: false
 ---
